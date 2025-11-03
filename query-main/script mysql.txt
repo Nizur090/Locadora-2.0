@@ -1,0 +1,17 @@
+SELECT * FROM locadora.filmes_locados;
+
+create database escolaa;
+use escolaa;
+
+create table alunos (
+id int auto_increment primary key,
+nome varchar(100),
+cpf varchar(21),
+mae varchar(100),
+ano_nascimento date
+);
+
+insert into alunos (nome, cpf, mae, ano_nascimento) values
+('Kleber Silva', '20322424324','Ruty silvana', '2001-01-21'),
+('Vitoria Ana','2933493223','Mirlene rubentina','2002-01-24'),
+('Vasco Gama','30987645623','Locona Maltina','2009-03-29');

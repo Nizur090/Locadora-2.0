@@ -1,0 +1,27 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* Evita que o menu "escape" do container */
+  background-color: #333; /* Cor de fundo do menu */
+}
+
+/* Estiliza os itens da lista para que fiquem alinhados na horizontal */
+li {
+  float: left; /* Para que os itens fiquem um ao lado do outro */
+}
+
+
+/* Estiliza os links */
+li a {
+  display: block; /* Faz com que o link ocupe todo o espaço do <li> */
+  color: white; /* Cor do texto */
+  text-align: center; /* Centraliza o texto */
+  padding: 14px 16px; /* Espaçamento interno (topo/baixo e laterais) */
+  text-decoration: none; /* Remove o sublinhado padrão */
+}
+
+/* Efeito ao passar o mouse por cima do link */
+li a:hover {
+  background-color: #111; /* Cor de fundo ao passar o mouse */
+}
